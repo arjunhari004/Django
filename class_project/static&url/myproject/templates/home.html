@@ -1,0 +1,20 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <h1>Home Page</h1>
+    <a href="{% url 'about' %}">About</a>
+    <a href="{% url 'profile' %}">Profile</a>
+    <img src="{% static 'css/images/car.jpeg' %}" alt="bmw" width="300px">  
+     <!-- 'css/images/car.jpeg' this is the path of image  -->
+  <img src="https://bugatti-newsroom.imgix.net/667499268f9399fbd36b30c1/BUGATTI-World-Premiere-Presskit-Images-01.jpg"
+     alt="Bugatti Car"
+     width="400px">
+</body>
+</html>
