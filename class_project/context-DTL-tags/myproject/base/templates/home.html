@@ -1,0 +1,80 @@
+<!-- <!-- <!-- <!-- <!DOCTYPE html>
+<!-- <html lang="en">
+<head> -->
+    <!-- <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head> --> -->
+<body> --> -->
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+
+        <h1>Home Page</h1>
+
+        <h2>1. Display All Details</h2>
+
+        {% for i,j in data.items %}
+            <h3>{{i}}</h3>
+            <h4>Name: {{j.name}}</h4>
+            <h4>Age: {{j.age}}</h4>
+        {% endfor %}
+
+        <hr>
+
+        <h2>2. If-Elif-Else Conditions</h2>
+
+        {% for i,j in data.items %}
+
+            {% if j.age > 100 %}
+                <h3>{{j.name}} - Very Old</h3>
+
+            {% elif j.age > 40 %}
+                <h3>{{j.name}} - Old</h3>
+
+            {% elif j.age > 20 %}
+                <h3>{{j.name}} - Adult</h3>
+
+            {% else %}
+                <h3>{{j.name}} - Young</h3>
+
+            {% endif %}
+
+        {% endfor %}
+
+        <hr>
+
+        <h2>3. Iron Man Details Only</h2>
+
+        <h3>{{data.d1}}</h3>
+
+    </center>
+</body>
+</html>
+    <!-- <center> -->
+        <!-- <h1>Home Page</h1> -->
+        <!-- <h3>name:{{dict.name}}</h3>
+        <h3>age:{{dict.age}}</h3> 
+        <h3>{{data}}</h3> -->
+        {% for i in data %}
+        {% if i.age > 20 %}
+            <!-- <h3>Hello{{i.name}}</h3>
+            {% else %}
+            <h4>You are under 20!</h4>
+        {% endif %}
+        <h4>{{i}}</h4>
+        {% endfor %}
+    </center>
+</body>
+</html>  -->
+
+
+
+

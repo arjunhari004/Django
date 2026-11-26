@@ -1,0 +1,17 @@
+{% extends 'main.html' %}
+{% load static %}
+
+{% block b1 %}
+<h1>Welcome to Stream.com</h1>
+<p>Here You Can Find Unlimited Movies To Stream</p>
+<a href="{% url 'movies' %}">Explore Movies</a> <br><br>
+
+{% for i in data  %}
+<img src="{% static i.image %}" alt="{{i.name}}">
+<h3>{{ i.name }}</h3>
+<p>{{ i.rating }}</p>
+<p>{{ i.year }}</p>
+<a href="">View Details</a>
+<br><br>
+{% endfor %}
+{% endblock %}
