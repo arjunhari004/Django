@@ -25,8 +25,9 @@
 {% for i in data %}
 <h5>Name: {{i.sname}}</h5>
 <p>CGPA:{{i.cgpa}}</p>
-<a href="{% url 'update' %}">update</a>
-<a href="">delete</a>
+<a href="{% url 'update' pk=i.id %}">update</a>
+<a href="{% url 'delete' pk=i.id %}">Delete</a>
+<br><br>
 {% empty %}
 <h5>NO data is found in student model</h5>
 {% endfor %}    
