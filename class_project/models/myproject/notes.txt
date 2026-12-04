@@ -1,0 +1,37 @@
+1.First go to settings and link the base project
+2.then go to models.py in vase project and write the code 
+        class course(models.Model)-this will be consider as tables the behavior of the table present inside the model class
+        model is present inside the python file
+        class course(models.Model):by inheriting the behavior of a table from the model
+
+
+python manage.py makemigrations-is the important command to run for transformation   
+then after this command we can see a new 0001_initial.py file has created inside the migrations file of base and after that download sqliteviwer extension
+
+3.then python manage.py sqlmigrate base 0001 write this command
+
+        - Create model course
+--
+    CREATE TABLE "base_course" ("id" integer NOT NULL PRIMARY KEY AUTOINCREMENT, "name" varchar(10) NOT NULL, "code" varchar(12) NOT NULL);
+    COMMIT;
+this will generated after that    
+
+4.python manage.py migrate-then write this command
+        you can de db.sqlite changes 
+5.# code = models.CharField(max_length=12) -comment this code and run "python manage.py makemigrations" 
+         base\migrations\0002_remove_course_code.py-this will get as output        
+
+6.python = models.CharField(max_length=10)-rename this file as python 
+    se\migrations\0003_rename_name_course_python.py
+    ~ Rename field name on course to python then this will get as output
+
+7.python manage.py sqlmigrate base 0003-then run this command
+        project>python manage.py sqlmigrate base 0003
+BEGIN;
+--
+-- Rename field name on course to python
+--
+ALTER TABLE "base_course" RENAME COLUMN "name" TO "python";
+COMMIT; this will be get in terminal        
+
+8. cname = models.CharField(max_length=5,null=True) then make changes in it and run migrations 

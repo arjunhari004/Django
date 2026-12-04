@@ -1,0 +1,28 @@
+
+{% extends 'main.html' %}
+{% load static %}
+
+{% block b1 %}
+
+<center>
+
+    <h1>{{data.name}} Movie Details</h1>
+
+    <img src="{% static data.image %}" 
+         alt="{{data.name}}" 
+         width="250" 
+         height="350"
+         style="object-fit: cover;">
+
+    <h3>{{data.name}}</h3>
+
+    <p><strong>Year:</strong> {{data.year}}</p>
+    <p><strong>Rating:</strong> {{data.rating}}</p>
+    <p><strong>Genre:</strong> {{data.genre}}</p>
+    <p><strong>Duration:</strong> {{data.duration}} mins</p>
+    <p><strong>Director:</strong> {{data.director}}</p>
+    <p><strong>Language:</strong> {{data.language}}</p>
+
+</center>
+
+{% endblock %}

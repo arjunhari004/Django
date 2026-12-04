@@ -1,0 +1,25 @@
+So today 28-11-26
+first created admin-panel folder and then generted the setup and creted base app and register base in settings and write in models.py and after that do the commands
+
+
+    #python manage.py makemigrations---->covert python to sql
+    #python manage.py migrate ---> apply the sql code to database
+    #python manage.py sqlmigrate app_name file_no ---> to see the Generated sql code from python code
+    #python manage.py createsuperuser ---> used to create super user credentials
+ then give the user name and password username=user1
+ password=django2004
+
+
+ After that go to admin.py and write code there
+
+ and above import this command from .models import *
+
+
+ and go to browser and add student names there and save
+
+ and after that go to admin and change 'pass' to list_display = ['sname']
+
+ and write these changes
+
+  list_display = ['sname','dept','age']
+    search_fields = ['name']

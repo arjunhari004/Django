@@ -1,15 +1,23 @@
+
 {% extends 'main.html' %}
 {% load static %}
-{% block b1 %}
 
-<h1>All Movies</h1>
-<p>Here are the Movies Available on the stream.com</p>
-{% for i in data %}
-<img src="{% static i.image %}" alt="{{i.name}}"> <br>
-<h3>{{ i.name }}</h3>
-<p><strong>Ratibg</strong>{{i.rating}}</p>
-<p><strong>Year of release</strong>{{i.year}}</p>
-<p><strong>Genre</strong>{{i.genre}}</p>
-<a href="">View Details</a>
-{% endfor %}
+{% block b1 %}
+<center>
+    <h1>All Movies</h1>
+    <p>Here are the Movies Available on Stream.com</p>
+    {% for i in data %}
+        <img src="{% static i.image %}"
+             alt="{{i.name}}"
+             width="200"
+             height="280"
+             style="object-fit: cover;">
+        <h3>{{i.name}}</h3>
+        <p><strong>Rating: </strong>{{i.rating}}</p>
+        <p><strong>Year of Release: </strong>{{i.year}}</p>
+        <p><strong>Genre: </strong>{{i.genre}}</p>
+        <a href="{% url 'details' id=i.id %}">View Details</a>
+        <hr>
+    {% endfor %}
+</center>
 {% endblock %}

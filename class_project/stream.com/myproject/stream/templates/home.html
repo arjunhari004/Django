@@ -11,7 +11,7 @@
 <h3>{{ i.name }}</h3>
 <p>{{ i.rating }}</p>
 <p>{{ i.year }}</p>
-<a href="">View Details</a>
+<a href="{% url 'details' id=i.id %}">View Details</a>
 <br><br>
 {% endfor %}
 {% endblock %}

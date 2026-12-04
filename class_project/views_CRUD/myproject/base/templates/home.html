@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home Page</title>
+</head>
+<body>
+
+<center>
+    <h1>Home Page</h1>
+
+    <form action="" method="post">
+        {% csrf_token %}
+
+        <label for="n">Name</label>
+        <input type="text" name="name" id="n">
+        <br><br>
+
+        <label for="a">cgpa</label>
+        <input type="number" name="cgpa" id="a">
+        <br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+<hr>
+{% for i in data %}
+<h5>Name: {{i.sname}}</h5>
+<p>CGPA:{{i.cgpa}}</p>
+<a href="{% url 'update' %}">update</a>
+<a href="">delete</a>
+{% empty %}
+<h5>NO data is found in student model</h5>
+{% endfor %}    
+</center>
+
+</body>
+</html>
