@@ -1,0 +1,19 @@
+{% extends 'main.html' %}
+
+{% block b1 %}
+<h1>Add Page</h1>
+
+<form action="" method="POST">
+    {% csrf_token %}
+
+    <label for="t">Task</label>
+    <input type="text" name="task" id="t" placeholder="Enter your task title">
+    <br><br>
+
+    <label for="d">Description</label>
+    <input type="text" name="desc" id="d" placeholder="Enter your task description here">
+    <br><br>
+
+    <button type="submit">Add Task</button>
+</form>
+{% endblock %}

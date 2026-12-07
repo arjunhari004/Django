@@ -1,0 +1,16 @@
+{% extends 'main.html' %}
+
+{% block b1 %}
+
+<h1>Home Page</h1>
+
+{% for i in data %}
+    <h3>Task: <strong>{{ i.task }}</strong></h3>
+    <p>Description: <strong>{{ i.desc }}</strong></p>
+
+{% empty %}
+    <h2>No task found in your TODO list</h2>
+
+{% endfor %}
+
+{% endblock %}
