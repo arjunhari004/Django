@@ -3,6 +3,9 @@
 {% block b1 %}
 
 <h1>Home Page</h1>
+{% for i in messages %}
+<h3>{{i.message}}</h3>
+{% endfor %} <br><br>
 
 {% for i in data %}
     <h3>Task: <strong>{{ i.task }}</strong></h3>
