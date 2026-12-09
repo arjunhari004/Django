@@ -1,0 +1,10 @@
+{% extends 'main.html' %}
+
+{% block b1 %}
+<h1>Update Page</h1>
+<br>
+<form action="" method="post">
+    {% csrf_token %}
+    <label for="t">Task</label> <input type="text" name   >
+</form>
+{% endblock %}

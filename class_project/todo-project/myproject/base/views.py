@@ -20,3 +20,7 @@ def add(request):
         return redirect('home')
 
     return render(request, 'add.html')
+
+def update_h(request,pk):
+    r = home.objects.get(id=pk)
+    return render(request,'update.html',{'data':r})

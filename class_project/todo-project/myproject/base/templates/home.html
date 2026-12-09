@@ -10,6 +10,10 @@
 {% for i in data %}
     <h3>Task: <strong>{{ i.task }}</strong></h3>
     <p>Description: <strong>{{ i.desc }}</strong></p>
+    <a href="{% url 'update_h' pk=i.id %}">Update</a>
+    <a href="">Complete</a>
+    <a href="">Bin</a>
+    <br><br>
 
 {% empty %}
     <h2>No task found in your TODO list</h2>
